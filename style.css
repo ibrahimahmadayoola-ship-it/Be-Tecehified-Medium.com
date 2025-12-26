@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    flex-wrap: wrap;
+    background-color: rgb(245, 241, 236);
+}
+@media (min-width:1024px) {
+    nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40em;
+    padding: 1em 2em;
+    border-bottom: 1px solid black;
+}
+.h3-div{
+    font-size: 2em;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5em;
+    cursor: pointer;
+}
+.details a{
+    text-decoration: none;
+    color: black;
+}
+.details button{
+    background-color: black;
+    border: none;
+    color: white;
+    height: 3em;
+    width: 100px;
+    border-radius: 4em;
+    cursor: pointer;
+}
+main{
+    display: flex;
+    border-bottom: 1px solid black;
+}
+#text-div{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 2.5em;
+    padding-bottom: 1em;
+}
+#text-div p{
+    font-size: 7em;
+    width: 7.5em;
+    padding: 0em 0.7em;
+}
+.p1{
+    margin-top: 0.5em;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+main span{
+    font-size: 1.5em;
+    padding: 0em 3.2em;
+}
+main button{
+    background-color: black;
+    border: none;
+    color: white;
+    height: 2em;
+    width: 200px;
+    border-radius: 4em;
+    font-size: 1.5em;
+    margin-left: 3em;
+    cursor: pointer;
+}
+main img{
+    height: 490px;
+    width: 520px;
+}
+.footer1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
+.footer2{
+    display: none;
+}
+footer a{
+    text-decoration: none;
+    color: rgb(99, 97, 97);
+    padding: 1.5em 0em;
+    font-size: small;
+    
+}
+}
